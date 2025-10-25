@@ -1,0 +1,278 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио блогера TikTok, YouTube и Instagram - лучшие видео, советы по продвижению и контакты">
+    <title>Илья коробкин</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#main" class="skip-link">Перейти к основному содержанию</a>
+                <div class="logo">
+                    <h1>Достижения Харьковского гуля</h1>
+                </div>
+                <nav class="nav" aria-label="Основная навигация">
+                    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+                        <span class="hamburger"></span>
+                        <span class="sr-only">Меню</span>
+                    </button>
+                    <ul class="nav-menu" id="nav-menu">
+                        <li><a href="#about" class="nav-link">Обо мне</a></li>
+                        <li><a href="#videos" class="nav-link">Лучшие видео</a></li>
+                        <li><a href="#tips" class="nav-link">Советы</a></li>
+                        <li><a href="#contact" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main id="main">
+        <!-- Герой-секция -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 id="hero-title">Создаю контент, который вдохновляет</h1>
+                        <p class="hero-description">Лучший рубик, твич стример, любимка Глеба Борисовича</p>
+                        <div class="hero-buttons">
+                            <a href="#videos" class="btn btn-primary">Смотреть видео</a>
+                            <a href="#contact" class="btn btn-secondary">Связаться со мной</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="assets/hero-image.jpg" alt="Блогер создает контент" width="400" height="400">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Обо мне -->
+        <section id="about" class="about section" aria-labelledby="about-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="about-title">Обо мне</h2>
+                    <p>Знакомство с автором контента</p>
+                </header>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Привет! Меня зовут Алексей Коробкин, и я создаю развлекательный и образовательный контент для социальных сетей уже более 3 лет.</p>
+                        <p>Моя специализация — Твич</p>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat-number">500K+</span>
+                                <span class="stat-label">Подписчиков</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">1000+</span>
+                                <span class="stat-label">Видео</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">50M+</span>
+                                <span class="stat-label">Просмотров</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/about-image.jpg" alt="АлохаДенс - Стример" width="300" height="400">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Лучшие видео -->
+        <section id="videos" class="videos section" aria-labelledby="videos-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="videos-title">Лучшие видео</h2>
+                    <p>Мои самые популярные работы</p>
+                </header>
+                <div class="videos-grid">
+                    <article class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="assets/video1.jpg" alt="Обложка видео: Как правильно подкуриться от плиты" width="320" height="180">
+                            <div class="video-duration">2:15</div>
+                        </div>
+                        <div class="video-content">
+                            <h3 class="video-title">Как правильно подкуриться от плиты</h3>
+                            <p class="video-stats">1.2M просмотров • 2 недели назад</p>
+                            <a href="https://tiktok.com/video1" class="video-link" aria-label="Посмотреть видео: Как создать вирусный TikTok за 5 шагов">Смотреть</a>
+                        </div>
+                    </article>
+
+                    <article class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="assets/video2.jpg" alt="Обложка видео: Секреты монтажа для начинающих" width="320" height="180">
+                            <div class="video-duration">8:42</div>
+                        </div>
+                        <div class="video-content">
+                            <h3 class="video-title">Секреты монтажа для начинающих</h3>
+                            <p class="video-stats">850K просмотров • 1 месяц назад</p>
+                            <a href="https://youtube.com/video2" class="video-link" aria-label="Посмотреть видео: Секреты монтажа для начинающих">Смотреть</a>
+                        </div>
+                    </article>
+
+                    <article class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="assets/video3.jpg" alt="Обложка видео: Тренды Instagram Reels 2024" width="320" height="180">
+                            <div class="video-duration">0:45</div>
+                        </div>
+                        <div class="video-content">
+                            <h3 class="video-title">Тренды Instagram Reels 2024</h3>
+                            <p class="video-stats">950K просмотров • 3 недели назад</p>
+                            <a href="https://instagram.com/video3" class="video-link" aria-label="Посмотреть видео: Тренды Instagram Reels 2024">Смотреть</a>
+                        </div>
+                    </article>
+
+                    <article class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="assets/video4.jpg" alt="Обложка видео: Как увеличить вовлеченность на 300%" width="320" height="180">
+                            <div class="video-duration">12:25</div>
+                        </div>
+                        <div class="video-content">
+                            <h3 class="video-title">Как увеличить вовлеченность на 300%</h3>
+                            <p class="video-stats">720K просмотров • 2 месяца назад</p>
+                            <a href="https://youtube.com/video4" class="video-link" aria-label="Посмотреть видео: Как увеличить вовлеченность на 300%">Смотреть</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Советы по продвижению -->
+        <section id="tips" class="tips section" aria-labelledby="tips-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="tips-title">Советы по продвижению</h2>
+                    <p>Проверенные стратегии роста в социальных сетях</p>
+                </header>
+                <div class="tips-grid">
+                    <article class="tip-card">
+                        <div class="tip-icon" aria-hidden="true">📱</div>
+                        <h3>Адаптируйте контент под платформу</h3>
+                        <p>То, что работает на TikTok, не всегда подходит для YouTube. Изучите особенности каждой платформы и создавайте контент специально для нее.</p>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-icon" aria-hidden="true">⏰</div>
+                        <h3>Публикуйте в правильное время</h3>
+                        <p>Анализируйте активность вашей аудитории и публикуйте контент, когда ваши подписчики онлайн. Это значительно увеличивает охват.</p>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-icon" aria-hidden="true">🎯</div>
+                        <h3>Определите свою нишу</h3>
+                        <p>Не пытайтесь охватить все темы сразу. Сфокусируйтесь на конкретной нише и станьте в ней экспертом.</p>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-icon" aria-hidden="true">💬</div>
+                        <h3>Взаимодействуйте с аудиторией</h3>
+                        <p>Отвечайте на комментарии, проводите опросы и задавайте вопросы. Это создает сообщество вокруг вашего контента.</p>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-icon" aria-hidden="true">📊</div>
+                        <h3>Анализируйте статистику</h3>
+                        <p>Регулярно изучайте аналитику платформ, чтобы понимать, какой контент resonates с вашей аудиторией.</p>
+                    </article>
+
+                    <article class="tip-card">
+                        <div class="tip-icon" aria-hidden="true">🔄</div>
+                        <h3>Будьте последовательны</h3>
+                        <p>Регулярность публикаций - ключ к росту. Создайте контент-план и придерживайтесь его.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contact" class="contact section" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="contact-title">Контакты</h2>
+                    <p>Свяжитесь со мной для сотрудничества</p>
+                </header>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Мои социальные сети</h3>
+                        <ul class="social-links">
+                            <li>
+                                <a href="https://tiktok.com/@blogger" class="social-link" aria-label="Мой TikTok">
+                                    <span class="social-icon" aria-hidden="true">🎵</span>
+                                    TikTok: @blogger
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://youtube.com/@blogger" class="social-link" aria-label="Мой YouTube канал">
+                                    <span class="social-icon" aria-hidden="true">▶️</span>
+                                    YouTube: @blogger
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://instagram.com/@blogger" class="social-link" aria-label="Мой Instagram">
+                                    <span class="social-icon" aria-hidden="true">📷</span>
+                                    Instagram: @blogger
+                                </a>
+                            </li>
+                        </ul>
+
+                        <h3>Для сотрудничества</h3>
+                        <address class="contact-details">
+                            <p>Email: <a href="mailto:hello@blogger.com">hello@blogger.com</a></p>
+                            <p>Telegram: <a href="https://t.me/blogger">@blogger</a></p>
+                        </address>
+                    </div>
+
+                    <form class="contact-form" aria-labelledby="contact-form-title">
+                        <h3 id="contact-form-title">Написать сообщение</h3>
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p>&copy; 2024 Блогер Портфолио. Все права защищены.</p>
+                </div>
+                <nav class="footer-nav" aria-label="Дополнительная навигация">
+                    <ul>
+                        <li><a href="#about">Обо мне</a></li>
+                        <li><a href="#videos">Видео</a></li>
+                        <li><a href="#tips">Советы</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
